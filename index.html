@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamalnath V | Data Analyst & Analytics Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Kamalnath V - Detail-oriented Data Analyst skilled in SQL (PostgreSQL), Python, Power BI, and Data Storytelling.">
+    <meta name="keywords" content="Kamalnath V, Data Analyst, PostgreSQL, Python, Power BI, Data Science, Portfolio, Hosur Tamil Nadu">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js for Live Data Analytics Lab -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Three.js for 3D Cyber Background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Canvas Container -->
+    <div id="canvas-container"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-chart-network"></i></span>
+                <span class="logo-text">KAMALNATH<span class="highlight">.DATA</span></span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link active"><i class="fa-solid fa-user-astronaut"></i> Overview</a>
+                <a href="#lab" class="nav-link"><i class="fa-solid fa-flask-vial"></i> Analytics Lab</a>
+                <a href="#skills" class="nav-link"><i class="fa-solid fa-microchip"></i> Skills Matrix</a>
+                <a href="#projects" class="nav-link"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+                <a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Background</a>
+                <a href="#contact" class="nav-link btn-nav-cta"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Scroll Container -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="about" class="hero-section">
+            <div class="hero-content">
+                <div class="badge-status">
+                    <span class="pulse-dot"></span>
+                    <span>Available for Data Analyst Roles & Internships</span>
+                </div>
+                <h1 class="hero-title">
+                    Transforming Complex Data into <span class="gradient-text">Actionable Business Growth</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Hi, I'm <strong>Kamalnath V</strong> — a detail-oriented Data Analyst skilled in <strong>SQL (PostgreSQL)</strong>, <strong>Python</strong>, and <strong>Power BI</strong>. Uncovered <strong>$1.25L in retail losses</strong> and built 3 production-grade analytical pipelines.
+                </p>
+
+                <!-- Action CTA Group -->
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-diagram-project"></i> View 3 Case Studies
+                    </a>
+                    <a href="https://github.com/kamalnath16" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <i class="fa-brands fa-github"></i> GitHub Profile
+                    </a>
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+
+                <!-- Live Metrics Banner -->
+                <div class="kpi-banner">
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-receipt"></i></div>
+                        <div class="kpi-info">
+                            <span class="kpi-value" data-target="24994">0</span>
+                            <span class="kpi-label">Records Analyzed</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card highlight-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <div class="kpi-info">
+                            <span class="kpi-value-text">$1.67L</span>
+                            <span class="kpi-label">Losses & Fraud Flagged</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                        <div class="kpi-info">
+                            <span class="kpi-value-text">$2.29M+</span>
+                            <span class="kpi-label">Revenue Modeled</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-folder-tree"></i></div>
+                        <div class="kpi-info">
+                            <span class="kpi-value" data-target="3">0</span>
+                            <span class="kpi-label">End-to-End Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Analytics Lab Section -->
+        <section id="lab" class="section-container">
+            <div class="section-header">
+                <div class="section-tag"><i class="fa-solid fa-atom"></i> Case Study Showcase</div>
+                <h2 class="section-title">Interactive Data & Query <span class="gradient-text">Analytics Lab</span></h2>
+                <p class="section-description">
+                    Live interactive deep-dive exploring query architectures, window functions, and discount vs margin curves.
+                </p>
+            </div>
+
+            <div class="lab-grid">
+
+                <!-- Interactive Chart Box -->
+                <div class="lab-card chart-box">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-chart-scatter"></i> Discount Impact vs Net Profit Margin</h3>
+                        <div class="chart-controls">
+                            <button class="chart-btn active" id="btn-discount-view">Discount vs Profit</button>
+                            <button class="chart-btn" id="btn-region-view">Regional Margins</button>
+                        </div>
+                    </div>
+                    <div class="chart-canvas-container">
+                        <canvas id="retailAnalyticsChart"></canvas>
+                    </div>
+                    <div class="chart-insight-bar">
+                        <i class="fa-solid fa-circle-info highlight"></i>
+                        <span id="chart-insight-text">
+                            <strong>Key Insight:</strong> Orders with discount > 31% generated $2.59L in sales but caused $1.25L net loss (-48% margin). Recommending a 20% discount cap recovers profitability.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- SQL & Query Explorer -->
+                <div class="lab-card sql-box">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-code"></i> Code & Query Inspector</h3>
+                        <span class="tech-tag" id="current-tech-tag"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+                    </div>
+
+                    <div class="sql-tabs">
+                        <button class="sql-tab active" data-query="window">Retail Profitability (RANK)</button>
+                        <button class="sql-tab" data-query="python">Python RFM Segmentation</button>
+                        <button class="sql-tab" data-query="finance">Financial Fraud Audit</button>
+                    </div>
+
+                    <div class="code-editor-window">
+                        <div class="editor-header">
+                            <div class="editor-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="editor-filename" id="editor-filename">customer_profitability.sql</span>
+                            <button class="btn-copy-code" id="btn-copy-code"><i class="fa-regular fa-copy"></i> Copy</button>
+                        </div>
+                        <pre class="code-display"><code id="code-content">-- 1. Customer Profitability Analysis using Window Functions
+SELECT 
+    customer_name,
+    SUM(sales) AS total_revenue,
+    SUM(profit) AS total_profit,
+    RANK() OVER (ORDER BY SUM(sales) DESC) AS revenue_rank,
+    RANK() OVER (ORDER BY SUM(profit) ASC) AS loss_rank
+FROM retail_sales
+GROUP BY customer_name
+ORDER BY total_revenue DESC
+LIMIT 10;
+-- Result: Identified top customer ($23,669 revenue) caused $1,787 net loss!</code></pre>
+                    </div>
+
+                    <div class="query-takeaway" id="query-takeaway">
+                        <i class="fa-solid fa-lightbulb"></i> Proved that <strong>Revenue ≠ Profitability</strong>. High revenue accounts had heavy discount erosion resulting in negative profit margins.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section-container">
+            <div class="section-header">
+                <div class="section-tag"><i class="fa-solid fa-layer-group"></i> Technical Toolkit</div>
+                <h2 class="section-title">Skills & <span class="gradient-text">Competencies</span></h2>
+                <p class="section-description">
+                    Core analytical toolstack, visualization software, and querying techniques used for data modeling and business intelligence.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Querying & Programming</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-info"><span>SQL (PostgreSQL, MySQL)</span> <span class="skill-level">Advanced</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>Python (Pandas, NumPy, Scikit-learn)</span> <span class="skill-level">Proficient</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 86%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>Matplotlib & Seaborn</span> <span class="skill-level">Proficient</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 82%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Data Visualization & BI</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-info"><span>Power BI & DAX</span> <span class="skill-level">Advanced</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>Tableau</span> <span class="skill-level">Proficient</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 78%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>MS Excel (Advanced)</span> <span class="skill-level">Advanced</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Data Analysis & Engineering</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-info"><span>Window Functions (RANK, LAG, PARTITION)</span> <span class="skill-level">Expert</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>RFM Segmentation & Cohort Analysis</span> <span class="skill-level">Advanced</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>ETL Processes & Data Modeling</span> <span class="skill-level">Proficient</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 84%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Soft Skills & Storytelling</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-info"><span>Data Storytelling</span> <span class="skill-level">High</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>Analytical Thinking</span> <span class="skill-level">High</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span>Business Communication</span> <span class="skill-level">High</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 86%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Projects Section (3 Case Studies) -->
+        <section id="projects" class="section-container">
+            <div class="section-header">
+                <div class="section-tag"><i class="fa-solid fa-diagram-project"></i> Technical Portfolio</div>
+                <h2 class="section-title">Featured <span class="gradient-text">Data Case Studies</span></h2>
+                <p class="section-description">
+                    3 end-to-end analytical projects solving revenue loss, customer churn, and operational expense anomalies.
+                </p>
+
+                <!-- Project Filter Buttons -->
+                <div class="project-filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Projects (3)</button>
+                    <button class="filter-btn" data-filter="sql">SQL & Power BI</button>
+                    <button class="filter-btn" data-filter="python">Python & ML</button>
+                    <button class="filter-btn" data-filter="finance">Financial Analytics</button>
+                </div>
+            </div>
+
+            <div class="projects-grid-wrapper">
+
+                <!-- PROJECT 1 -->
+                <div class="project-featured-card" data-category="sql">
+                    <div class="project-badge">Case Study #1</div>
+                    <div class="project-content-wrapper">
+                        <div class="project-main-info">
+                            <h3 class="project-title">Retail Sales Analytics (PostgreSQL & Power BI)</h3>
+                            <p class="project-summary">
+                                End-to-end analysis on 9,994 retail transactions (2014–2017) evaluating product sales, regional profitability, discount policy impacts, and customer lifetime metrics.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tag"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+                                <span class="tag"><i class="fa-solid fa-chart-column"></i> Power BI</span>
+                                <span class="tag"><i class="fa-solid fa-calculator"></i> DAX</span>
+                                <span class="tag"><i class="fa-solid fa-filter"></i> Window Functions</span>
+                            </div>
+
+                            <div class="project-highlights">
+                                <div class="highlight-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <div><strong>$1.25L Loss Uncovered:</strong> 31%+ discount orders resulted in -48% net profit margin ($1.25L net loss). Recommended a 20% discount cap.</div>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <div><strong>Customer Profitability Analysis:</strong> Discovered top customer ($23,669 revenue) caused $1,787 net loss.</div>
+                                </div>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/kamalnath16" target="_blank" rel="noopener" class="btn btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub Repo
+                                </a>
+                                <button class="btn btn-secondary btn-open-modal" data-modal="modal-1">
+                                    <i class="fa-solid fa-expand"></i> Power BI Specs
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="project-visual-preview">
+                            <div class="preview-header">
+                                <span><i class="fa-solid fa-display"></i> Power BI Dashboard Specs</span>
+                                <span class="live-dot"></span>
+                            </div>
+                            <div class="dashboard-mockup">
+                                <div class="mockup-kpis">
+                                    <div class="mk-card"><span class="mk-title">Total Sales</span><span class="mk-val">$2.29M</span></div>
+                                    <div class="mk-card"><span class="mk-title">Total Profit</span><span class="mk-val accent-green">$285.78K</span></div>
+                                    <div class="mk-card"><span class="mk-title">Orders</span><span class="mk-val">9,994</span></div>
+                                </div>
+                                <div class="mockup-charts">
+                                    <div class="mk-chart">
+                                        <span class="mk-chart-title">Regional Margin Split</span>
+                                        <div class="progress-group"><span>West (14.94%)</span><div class="mini-bar"><div class="mini-fill fill-cyan" style="width: 85%;"></div></div></div>
+                                        <div class="progress-group"><span>Central (7.92%)</span><div class="mini-bar"><div class="mini-fill fill-purple" style="width: 45%;"></div></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div class="project-featured-card" data-category="python">
+                    <div class="project-badge">Case Study #2</div>
+                    <div class="project-content-wrapper">
+                        <div class="project-main-info">
+                            <h3 class="project-title">E-Commerce Customer RFM Segmentation & Churn Risk</h3>
+                            <p class="project-summary">
+                                Applied RFM (Recency, Frequency, Monetary) cohort modeling and K-Means clustering in Python on 15,000+ e-commerce customer transactions to identify high-value churn risks.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="tag"><i class="fa-solid fa-table"></i> Pandas</span>
+                                <span class="tag"><i class="fa-solid fa-robot"></i> Scikit-Learn</span>
+                                <span class="tag"><i class="fa-solid fa-chart-line"></i> RFM Analytics</span>
+                            </div>
+
+                            <div class="project-highlights">
+                                <div class="highlight-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <div><strong>Revenue Concentration:</strong> Discovered top 14.8% of users ("Champions") drive 52.4% of company revenue.</div>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <div><strong>$85.4K Churn Risk Flagged:</strong> Isolated 320 high-value customers inactive for >90 days and designed re-engagement campaign metrics.</div>
+                                </div>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/kamalnath16" target="_blank" rel="noopener" class="btn btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub Repo
+                                </a>
+                                <button class="btn btn-secondary btn-open-modal" data-modal="modal-2">
+                                    <i class="fa-solid fa-code"></i> Python Pipeline Details
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="project-visual-preview">
+                            <div class="preview-header">
+                                <span><i class="fa-solid fa-robot"></i> RFM Cluster Distribution</span>
+                                <span class="live-dot"></span>
+                            </div>
+                            <div class="dashboard-mockup">
+                                <div class="mockup-kpis">
+                                    <div class="mk-card"><span class="mk-title">Champions</span><span class="mk-val accent-green">14.8%</span></div>
+                                    <div class="mk-card"><span class="mk-title">Loyal</span><span class="mk-val">28.4%</span></div>
+                                    <div class="mk-card"><span class="mk-title">At-Risk Revenue</span><span class="mk-val" style="color:#ff4757">$85.4K</span></div>
+                                </div>
+                                <div class="mockup-charts">
+                                    <div class="mk-chart">
+                                        <span class="mk-chart-title">Customer Cohort Share</span>
+                                        <div class="progress-group"><span>Champions (52.4% Rev)</span><div class="mini-bar"><div class="mini-fill fill-cyan" style="width: 90%;"></div></div></div>
+                                        <div class="progress-group"><span>At-Risk (18.2% Rev)</span><div class="mini-bar"><div class="mini-fill fill-purple" style="width: 35%;"></div></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3 -->
+                <div class="project-featured-card" data-category="finance">
+                    <div class="project-badge">Case Study #3</div>
+                    <div class="project-content-wrapper">
+                        <div class="project-main-info">
+                            <h3 class="project-title">Corporate Financial KPI & Expense Anomaly Detection</h3>
+                            <p class="project-summary">
+                                PostgreSQL analytical suite evaluating 15,000+ corporate expense records to optimize branch operating margins, flag duplicate vendor billing, and track YTD budget variance.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tag"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+                                <span class="tag"><i class="fa-solid fa-file-invoice-dollar"></i> Finance Analytics</span>
+                                <span class="tag"><i class="fa-solid fa-sliders"></i> CTEs</span>
+                                <span class="tag"><i class="fa-solid fa-triangle-exclamation"></i> Fraud Audit</span>
+                            </div>
+
+                            <div class="project-highlights">
+                                <div class="highlight-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <div><strong>$42,500 Duplicate Claims Flagged:</strong> Built automated SQL audit query catching identical invoice numbers & dates across vendors.</div>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fa-solid fa-check-circle"></i>
+                                    <div><strong>14.2% Budget Overrun Isolated:</strong> Isolated Central Region IT and Logistics departments exceeding monthly spend targets.</div>
+                                </div>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/kamalnath16" target="_blank" rel="noopener" class="btn btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub Repo
+                                </a>
+                                <button class="btn btn-secondary btn-open-modal" data-modal="modal-3">
+                                    <i class="fa-solid fa-magnifying-glass-dollar"></i> Audit Specs
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="project-visual-preview">
+                            <div class="preview-header">
+                                <span><i class="fa-solid fa-chart-line"></i> Expense Anomaly Monitor</span>
+                                <span class="live-dot"></span>
+                            </div>
+                            <div class="dashboard-mockup">
+                                <div class="mockup-kpis">
+                                    <div class="mk-card"><span class="mk-title">Duplicate Flagged</span><span class="mk-val" style="color:#ff4757">$42.5K</span></div>
+                                    <div class="mk-card"><span class="mk-title">Branches Analyzed</span><span class="mk-val">12</span></div>
+                                    <div class="mk-card"><span class="mk-title">Top Margin</span><span class="mk-val accent-green">24.5%</span></div>
+                                </div>
+                                <div class="mockup-charts">
+                                    <div class="mk-chart">
+                                        <span class="mk-chart-title">Budget Overrun Risk</span>
+                                        <div class="progress-group"><span>Central Region (>15% Over)</span><div class="mini-bar"><div class="mini-fill" style="width: 85%; background:#ff4757;"></div></div></div>
+                                        <div class="progress-group"><span>West Region (Safe)</span><div class="mini-bar"><div class="mini-fill fill-cyan" style="width: 40%;"></div></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Background Section -->
+        <section id="education" class="section-container">
+            <div class="section-header">
+                <div class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academic Journey</div>
+                <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+                <p class="section-description">
+                    Strong academic foundation in Data Science, Statistics, and Analytics methodologies.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fa-solid fa-user-graduate"></i></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 – 2026</div>
+                        <h3 class="timeline-title">Bachelor of Science in Data Science</h3>
+                        <h4 class="timeline-subtitle">Discover College of Arts and Science, Tamil Nadu</h4>
+                        <p class="timeline-desc">
+                            Comprehensive study of statistical modeling, data structures, SQL database administration, Python programming, EDA, and machine learning fundamentals.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Data Science</span>
+                            <span>PostgreSQL</span>
+                            <span>Python</span>
+                            <span>Statistics</span>
+                            <span>Data Visualization</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Completed</div>
+                        <h3 class="timeline-title">Higher Secondary Education</h3>
+                        <h4 class="timeline-subtitle">Sri Vidya Mandhir Matric Hr. Sec. School, Namakkal, Tamil Nadu</h4>
+                        <p class="timeline-desc">
+                            Focused on Mathematics, Physics, and Computer Science foundation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-container">
+            <div class="contact-card">
+                <div class="contact-content">
+                    <div class="section-tag"><i class="fa-solid fa-paper-plane"></i> Get In Touch</div>
+                    <h2 class="contact-title">Let's Build <span class="gradient-text">Data-Driven Solutions</span> Together</h2>
+                    <p class="contact-subtitle">
+                        I am actively seeking Data Analyst, BI Analyst, or Junior Analytics Engineer opportunities. Feel free to reach out directly!
+                    </p>
+
+                    <div class="contact-details-grid">
+                        <a href="mailto:kamalnaath93@gmail.com" class="contact-info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="info-label">Email Me</span>
+                                <span class="info-value">kamalnaath93@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+919345995478" class="contact-info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="info-label">Call / WhatsApp</span>
+                                <span class="info-value">+91 9345995478</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Hosur, Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social-bar">
+                        <a href="https://github.com/kamalnath16" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i> GitHub: kamalnath16
+                        </a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2026 Kamalnath V. Crafted with 3D Three.js & Data Analytics Science.</p>
+            <div class="back-to-top" id="back-to-top" title="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Dashboard Modal Window 1 -->
+    <div class="modal-overlay" id="modal-1">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-chart-column"></i> Retail Analytics Power BI Specs</h3>
+                <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-spec-grid">
+                    <div class="spec-card"><div class="spec-number">1</div><h4>KPI Cards</h4><p>Total Revenue ($2.29M), Profit ($285.78K), Orders (9,994), Avg Discount (15.5%).</p></div>
+                    <div class="spec-card"><div class="spec-number">2</div><h4>Category Bar Chart</h4><p>Exposes Tables sub-category loss driver ($17,725 net loss).</p></div>
+                    <div class="spec-card"><div class="spec-number">3</div><h4>Regional Margin Donut</h4><p>West (14.94%) vs Central (7.92%) margin comparison.</p></div>
+                    <div class="spec-card"><div class="spec-number">4</div><h4>Scatter Plot</h4><p>Demonstrates profit collapse when discount exceeds 20-30%.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Modal Window 2 -->
+    <div class="modal-overlay" id="modal-2">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3><i class="fa-brands fa-python"></i> Python RFM Pipeline Specs</h3>
+                <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-spec-grid">
+                    <div class="spec-card"><div class="spec-number">1</div><h4>Quintile Scoring</h4><p>Computes Recency, Frequency, Monetary values into 1-5 quantiles.</p></div>
+                    <div class="spec-card"><div class="spec-number">2</div><h4>K-Means Clustering</h4><p>Validates cohort boundaries using unsupervised machine learning.</p></div>
+                    <div class="spec-card"><div class="spec-number">3</div><h4>Churn Alert</h4><p>Flags 320 high-value customers inactive for over 90 days ($85.4K revenue risk).</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Modal Window 3 -->
+    <div class="modal-overlay" id="modal-3">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-file-invoice-dollar"></i> Financial Fraud & Audit Specs</h3>
+                <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-spec-grid">
+                    <div class="spec-card"><div class="spec-number">1</div><h4>Duplicate Audit</h4><p>Flagged $42,500 in duplicate vendor claims billed on identical dates.</p></div>
+                    <div class="spec-card"><div class="spec-number">2</div><h4>YTD Rolling Sums</h4><p>Tracked monthly departmental budget burn rate using `SUM() OVER`.</p></div>
+                    <div class="spec-card"><div class="spec-number">3</div><h4>Regional Ranking</h4><p>Evaluated operating margins across 12 branches using `RANK() PARTITION BY`.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="three-bg.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
