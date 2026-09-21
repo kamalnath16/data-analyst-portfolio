@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamalnath V - Data Analyst Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @page {
+            size: A4;
+            margin: 10mm 12mm;
+        }
+
+        @media print {
+            body {
+                background: none;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .print-toolbar {
+                display: none !important;
+            }
+            .page {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                width: 100%;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #1e293b;
+            background-color: #f8fafc;
+            line-height: 1.45;
+            font-size: 9.5pt;
+        }
+
+        /* Action Floating Toolbar (Hidden when Printing) */
+        .print-toolbar {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #0f172a;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 9999;
+        }
+
+        .btn-print {
+            background: #00f2fe;
+            color: #0f172a;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s ease;
+        }
+
+        .btn-print:hover {
+            background: #38bdf8;
+            transform: scale(1.05);
+        }
+
+        /* Resume Container Page */
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background: #ffffff;
+            padding: 14mm 16mm;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 4px;
+        }
+
+        /* Header */
+        header {
+            border-bottom: 2px solid #0284c7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .header-title h1 {
+            font-size: 20pt;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .header-title .subtitle {
+            font-size: 10pt;
+            font-weight: 600;
+            color: #0284c7;
+            margin-top: 2px;
+        }
+
+        .header-contact {
+            text-align: right;
+            font-size: 8.5pt;
+            color: #475569;
+            line-height: 1.5;
+        }
+
+        .header-contact a {
+            color: #0284c7;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .header-contact i {
+            width: 14px;
+            color: #0284c7;
+        }
+
+        /* Section Header */
+        .section-title {
+            font-size: 10.5pt;
+            font-weight: 700;
+            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 3px;
+            margin-top: 10px;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .section-title i {
+            color: #0284c7;
+            font-size: 9.5pt;
+        }
+
+        /* Summary */
+        .summary-text {
+            font-size: 9pt;
+            color: #334155;
+            text-align: justify;
+        }
+
+        .summary-text strong {
+            color: #0f172a;
+        }
+
+        /* Technical Skills Table/Grid */
+        .skills-container {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            font-size: 8.8pt;
+        }
+
+        .skill-row {
+            display: flex;
+        }
+
+        .skill-label {
+            width: 160px;
+            font-weight: 700;
+            color: #0f172a;
+            flex-shrink: 0;
+        }
+
+        .skill-values {
+            color: #334155;
+        }
+
+        /* Projects Section */
+        .project-item {
+            margin-bottom: 9px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .project-name {
+            font-size: 9.8pt;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .project-tech {
+            font-size: 8.5pt;
+            font-weight: 600;
+            color: #0284c7;
+            font-style: italic;
+        }
+
+        .project-bullets {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-bullets li {
+            position: relative;
+            padding-left: 12px;
+            font-size: 8.8pt;
+            color: #334155;
+            margin-bottom: 2px;
+        }
+
+        .project-bullets li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #0284c7;
+            font-weight: bold;
+        }
+
+        .project-bullets strong {
+            color: #0f172a;
+        }
+
+        /* Education */
+        .edu-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 9pt;
+            margin-bottom: 3px;
+        }
+
+        .edu-degree {
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .edu-school {
+            color: #475569;
+        }
+
+        .edu-year {
+            font-weight: 600;
+            color: #0284c7;
+        }
+
+        /* Print Override Rules */
+        @media print {
+            body {
+                background: none;
+            }
+            .print-toolbar {
+                display: none !important;
+            }
+            .page {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Action Toolbar -->
+    <div class="print-toolbar">
+        <span>Save your updated resume as PDF:</span>
+        <button class="btn-print" onclick="window.print()">
+            <i class="fa-solid fa-file-pdf"></i> Download PDF
+        </button>
+    </div>
+
+    <!-- Printable Resume Page -->
+    <div class="page">
+
+        <!-- Header -->
+        <header>
+            <div class="header-title">
+                <h1>KAMALNATH V</h1>
+                <div class="subtitle">Data Analyst & Analytics Engineer</div>
+            </div>
+            <div class="header-contact">
+                <div><i class="fa-solid fa-location-dot"></i> Hosur, Tamil Nadu, India</div>
+                <div><i class="fa-solid fa-phone"></i> +91 9345995478 | <i class="fa-solid fa-envelope"></i> kamalnaath93@gmail.com</div>
+                <div><i class="fa-solid fa-globe"></i> Portfolio: <a href="https://kamalnath16.github.io/data-analyst-portfolio/" target="_blank">kamalnath16.github.io/data-analyst-portfolio</a></div>
+                <div><i class="fa-brands fa-github"></i> GitHub: <a href="https://github.com/kamalnath16" target="_blank">github.com/kamalnath16</a></div>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <div class="section-title"><i class="fa-solid fa-user"></i> Professional Summary</div>
+        <p class="summary-text">
+            Detail-oriented Data Analyst skilled in <strong>SQL (PostgreSQL, MySQL)</strong>, <strong>Python (Pandas, NumPy, Scikit-learn)</strong>, and <strong>Power BI (DAX)</strong> with a proven track record of constructing end-to-end analytical pipelines. Experienced in analyzing 24,000+ data records across retail, e-commerce, and corporate finance domains — uncovering <strong>$1.25L in avoidable losses</strong> and flagging <strong>$42.5K in duplicate vendor billing</strong>. Expert in window functions, RFM segmentation, EDA, and executive dashboard modeling.
+        </p>
+
+        <!-- Technical Skills -->
+        <div class="section-title"><i class="fa-solid fa-code"></i> Technical Skills</div>
+        <div class="skills-container">
+            <div class="skill-row">
+                <div class="skill-label">Querying & Databases:</div>
+                <div class="skill-values">SQL (PostgreSQL, MySQL), Window Functions (RANK, LAG, PARTITION BY), CTEs, Complex Joins.</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-label">Data Science & Python:</div>
+                <div class="skill-values">Python 3.10, Pandas, NumPy, Scikit-learn (K-Means Clustering, RFM Quantiles), Matplotlib, Seaborn.</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-label">Data Visualization & BI:</div>
+                <div class="skill-values">Power BI, DAX, Tableau, MS Excel (Advanced Pivot Tables, VLOOKUP), Executive KPI Dashboards.</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-label">Analytics & Soft Skills:</div>
+                <div class="skill-values">Exploratory Data Analysis (EDA), Data Cleaning, Cohort Analysis, Business Communication, Data Storytelling.</div>
+            </div>
+        </div>
+
+        <!-- Technical Case Studies & Projects -->
+        <div class="section-title"><i class="fa-solid fa-diagram-project"></i> Technical Case Studies & Projects</div>
+        
+        <div class="project-item">
+            <div class="project-header">
+                <div class="project-name">1. Retail Sales Analytics & Profitability Recovery</div>
+                <div class="project-tech">PostgreSQL & Power BI</div>
+            </div>
+            <ul class="project-bullets">
+                <li>Performed end-to-end analysis on 9,994 retail orders (2014–2017) using PostgreSQL evaluating regional margins & product drivers.</li>
+                <li>Conducted discount impact analysis via <code>CASE WHEN</code> bucketing — identified >31% discounts generated $2.59L in sales but caused a <strong>$1.25L net loss (-48% margin)</strong>.</li>
+                <li>Recommended a 20% discount cap policy; identified 'Tables' sub-category as primary loss driver ($17,725 net loss).</li>
+                <li>Built interactive 5-visual Power BI dashboard displaying KPI summary cards ($2.29M sales, $285.78K profit) and monthly trend lines.</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div class="project-name">2. E-Commerce Customer RFM Segmentation & Churn Risk</div>
+                <div class="project-tech">Python (Pandas, Scikit-Learn)</div>
+            </div>
+            <ul class="project-bullets">
+                <li>Developed behavioral RFM cohort scoring and unsupervised K-Means clustering in Python across 15,000+ transaction records.</li>
+                <li>Discovered revenue concentration where top 14.8% of customers ("Champions") drive <strong>52.4% of total company revenue</strong>.</li>
+                <li>Isolated <strong>$85.4K in revenue at risk</strong> concentrated in 320 high-frequency customers inactive for >90 days.</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="project-header">
+                <div class="project-name">3. Corporate Financial KPI & Expense Fraud Audit</div>
+                <div class="project-tech">PostgreSQL & Power BI</div>
+            </div>
+            <ul class="project-bullets">
+                <li>Analyzed 15,000 financial expense records across 12 regional branches using PostgreSQL CTEs and <code>RANK() OVER PARTITION BY</code>.</li>
+                <li>Constructed an automated SQL audit query that flagged <strong>$42,500 in duplicate vendor invoice claims</strong> billed on identical dates.</li>
+                <li>Isolated a <strong>14.2% operating budget overrun</strong> in Central Region logistics and IT departments using rolling YTD spend sums.</li>
+            </ul>
+        </div>
+
+        <!-- Education -->
+        <div class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</div>
+        
+        <div class="edu-item">
+            <div>
+                <span class="edu-degree">Bachelor of Science in Data Science</span> – <span class="edu-school">Discover College of Arts and Science, Tamil Nadu</span>
+            </div>
+            <div class="edu-year">2023 – 2026</div>
+        </div>
+        
+        <div class="edu-item">
+            <div>
+                <span class="edu-degree">Higher Secondary Education</span> – <span class="edu-school">Sri Vidya Mandhir Matric Hr. Sec. School, Namakkal, Tamil Nadu</span>
+            </div>
+            <div class="edu-year">Completed</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
